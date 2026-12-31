@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "ru.instantxp.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ExperienceOrbRendererMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "instantxp",
+  "version": "1.0.0",
+  "name": "Instant XP",
+  "description": "Мгновенный сбор опыта и свой цвет сфер опыта",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.instantxp.InstantXp"],
+    "client": ["ru.instantxp.InstantXpClient"]
+  },
+  "mixins": ["instantxp.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
